@@ -1,0 +1,46 @@
+# Build / install trees
+/build/
+/install/
+/dist/
+/out/
+cmake-build-*/
+CMakeUserPresets.json
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+CTestTestfile.cmake
+_deps/
+# Generated CMake (keep source CMakeLists.txt tracked)
+
+# Generated / CPack
+compile_commands.json
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+Makefile
+build.ninja
+.ninja_deps
+.ninja_log
+rules.ninja
+*.zip
+*_CPack_Packages/
+# Root binary if built with g++ without a build/ dir
+/memory_sim
+/memsim_gui
+
+# IDE / OS
+.cache/
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+.~lock.*
+*.autosave
+
+# Local documents (often contain IDs; remove this line if you want *.docx tracked)
+*.docx

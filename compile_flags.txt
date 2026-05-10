@@ -1,0 +1,15 @@
+# =============================================================================
+# Root compile_flags for clangd / clang -- @file (optional Qt paths for gui/).
+# Merged with .clangd; see README if headers fail to resolve.
+# =============================================================================
+-Iinclude
+-std=c++17
+-DQT_WIDGETS_LIB
+-I/usr/include/x86_64-linux-gnu/qt6
+-I/usr/include/x86_64-linux-gnu/qt6/QtCore
+-I/usr/include/x86_64-linux-gnu/qt6/QtGui
+-I/usr/include/x86_64-linux-gnu/qt6/QtWidgets
+-I/usr/include/qt6
+-I/usr/include/qt6/QtCore
+-I/usr/include/qt6/QtGui
+-I/usr/include/qt6/QtWidgets

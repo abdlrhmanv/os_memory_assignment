@@ -1,0 +1,8 @@
+# =============================================================================
+# clangd: merge these flags with compile_flags.txt in the project root.
+# No CompilationDatabase by default — stale build/compile_commands breaks -Iinclude.
+# =============================================================================
+CompileFlags:
+  Add:
+    - -Iinclude
+    - -std=c++17
